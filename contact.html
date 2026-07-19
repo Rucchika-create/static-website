@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Connect With Us safely | Apex Digital</title>
+  <meta name="description" content="Get in touch with Apex Digital. Submit inquiries securely through our fully accessible, validated communications interface.">
+  <link rel="canonical" href="https://example.com/contact.html">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <header>
+    <div class="nav-container">
+      <div class="logo"><strong>Apex Digital</strong></div>
+      <nav aria-label="Main Navigation">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <h1>Initialize Partnership</h1>
+    <p>Please provide required structural telemetry fields. Our standard validation system reviews formatting in real-time.</p>
+
+    <!-- Visual container for server status/summary validation announcement -->
+    <div id="form-summary" class="visually-hidden" role="alert"></div>
+
+    <form id="accessible-form" action="#" method="POST" novalidate style="max-width: 600px; margin-top: 2rem;">
+      
+      <div class="form-group">
+        <label for="username">Full Name <span aria-hidden="true">*</span></label>
+        <input 
+          type="text" 
+          id="username" 
+          name="username" 
+          required 
+          aria-required="true" 
+          aria-describedby="name-error"
+          autocomplete="name">
+        <span id="name-error" class="error-message">Full name must contain at least 2 characters.</span>
+      </div>
+
+      <div class="form-group">
+        <label for="useremail">Email Address <span aria-hidden="true">*</span></label>
+        <input 
+          type="email" 
+          id="useremail" 
+          name="useremail" 
+          required 
+          aria-required="true" 
+          aria-describedby="email-error"
+          autocomplete="email">
+        <span id="email-error" class="error-message">Please enter a valid, structured email address.</span>
+      </div>
+
+      <div class="form-group">
+        <label for="usermessage">Project Scope Description <span aria-hidden="true">*</span></label>
+        <textarea 
+          id="usermessage" 
+          name="usermessage" 
+          rows="5" 
+          required 
+          aria-required="true" 
+          aria-describedby="message-error"></textarea>
+        <span id="message-error" class="error-message">Scope parameters cannot be blank.</span>
+      </div>
+
+      <button type="submit">Submit Platform Data</button>
+    </form>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Apex Digital. All rights reserved. Made under strict compliance guidelines.</p>
+  </footer>
+
+  <script src="validation.js"></script>
+</body>
+</html>
